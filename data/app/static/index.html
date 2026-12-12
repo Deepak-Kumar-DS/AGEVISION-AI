@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AGEVISION AI — Facial Age Estimation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="rail">
+    <div class="brand-mark">A<span>V</span></div>
+    <div class="rail-line"></div>
+    <div class="rail-icon active">⌁</div><div class="rail-icon">◫</div><div class="rail-icon">⌘</div>
+    <div class="rail-bottom">DK</div>
+  </aside>
+  <main>
+    <header class="topbar">
+      <div><div class="eyebrow">COMPUTER VISION LAB / 001</div><div class="brand-name">AGEVISION <span>AI</span></div></div>
+      <div class="top-right"><span class="status-dot"></span><span id="apiStatus">CHECKING SYSTEM</span><span class="version">BUILD 1.0.0</span></div>
+    </header>
+    <section class="intro">
+      <div><div class="eyebrow cyan">FACIAL ANALYSIS ENGINE</div><h1>Estimate age.<br><em>Understand the signal.</em></h1>
+      <p class="lead">A computer-vision research interface combining face detection and deep-learning age estimation.</p></div>
+      <div class="orb"><div class="orb-inner">AV<span>AI</span></div><div class="orb-ring"></div></div>
+    </section>
+    <section class="workspace">
+      <div class="panel upload-panel">
+        <div class="panel-head"><div><span class="step">01</span><h2>Input image</h2></div><span class="micro">JPG / PNG / WEBP · MAX 8 MB</span></div>
+        <label class="dropzone" id="dropzone" for="fileInput">
+          <input id="fileInput" type="file" accept="image/jpeg,image/png,image/webp">
+          <div class="upload-symbol">↑</div><strong>Drop an image here</strong><span>or <u>browse files</u></span>
+          <div class="preview-wrap" id="previewWrap"><img id="preview" alt="Selected image preview"></div>
+        </label>
+        <label class="consent"><input type="checkbox" id="consent"><span>I have permission to use this image and consent to its temporary processing for age estimation.</span></label>
+        <button id="analyzeBtn" class="primary" disabled><span>RUN AGE ESTIMATION</span><b>↗</b></button>
+        <p class="fine">Images are processed in memory and are not stored by this demo.</p>
+      </div>
+      <div class="panel result-panel">
+        <div class="panel-head"><div><span class="step">02</span><h2>Analysis output</h2></div><span class="live-label"><i></i> LIVE ENGINE</span></div>
+        <div id="emptyState" class="empty-state"><div class="scan-icon">◎</div><h3>Awaiting image input</h3><p>Upload a clear, front-facing image to begin the analysis sequence.</p><div class="empty-rule"></div><span class="micro">NO IMAGE · NO PREDICTION</span></div>
+        <div id="loading" class="loading hidden"><div class="loader"></div><h3>Processing facial features</h3><p>Running face detection and age inference…</p></div>
+        <div id="results" class="results hidden"></div>
+      </div>
+    </section>
+    <section class="bottom-grid">
+      <div class="panel method-panel"><div class="eyebrow">MODEL PIPELINE</div><h3>Two-stage intelligence</h3>
+        <div class="pipeline"><div class="pipe-node">01 <b>OpenCV</b><small>FACE DETECTION</small></div><div class="pipe-arrow">→</div><div class="pipe-node">02 <b>DeepFace</b><small>PRE-TRAINED AGE</small></div><div class="pipe-arrow">+</div><div class="pipe-node">03 <b>Custom CNN</b><small>OPTIONAL UTKFACE</small></div></div>
+      </div>
+      <div class="panel note-panel"><div class="eyebrow">RESPONSIBLE AI</div><h3>Estimate, never assume.</h3><p>Facial appearance cannot establish a person's actual age. Outputs are approximate and can be biased or inaccurate. Do not use for consequential decisions.</p></div>
+    </section>
+    <footer><span>AGEVISION AI <i>·</i> DEVELOPED BY DEEPAK KUMAR</span><span>RESEARCH PROTOTYPE / NOT FOR IDENTITY OR ELIGIBILITY CHECKS</span></footer>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body></html>
